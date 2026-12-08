@@ -134,6 +134,31 @@ h1 span{color:var(--yellow)}
 .footer{border-top:1px solid #ffffff20;padding:20px 0 25px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#7d7d7d;font-size:9px;letter-spacing:1px}
 .footer strong{color:#eee}
 
+
+.about-section{padding:54px 0 48px;border-bottom:1px solid #ffffff1c;scroll-margin-top:18px}
+.about-heading{max-width:780px;margin-bottom:24px}
+.about-eyebrow{font-size:10px;letter-spacing:2px;color:var(--yellow);font-weight:900;margin-bottom:10px}
+.about-title{font-size:clamp(28px,4vw,43px);line-height:1.08;letter-spacing:-1.5px;font-weight:950;margin:0 0 14px}
+.about-title span{color:var(--yellow)}
+.about-intro{max-width:820px;color:#c2c2c2;font-size:14px;line-height:1.85;margin:0}
+.about-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:25px}
+.about-card{min-width:0;border:1px solid #333;background:linear-gradient(145deg,#151922,#090b11);border-radius:13px;padding:19px}
+.about-card-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:11px;background:#ffd40018;border:1px solid #ffd40065;color:var(--yellow);font-size:17px;font-weight:950;margin-bottom:13px}
+.about-card h3{font-size:14px;line-height:1.35;margin:0 0 8px;color:#fff}
+.about-card p{font-size:11px;line-height:1.75;color:#aaa;margin:0}
+.about-bottom{margin-top:20px;padding:18px 20px;border:1px solid #6e5c18;border-radius:12px;background:linear-gradient(110deg,#211b08,#101116 65%);color:#d8d8d8;font-size:12px;line-height:1.8}
+.about-bottom strong{color:var(--yellow)}
+@media(max-width:700px){
+ .about-section{padding:37px 0 32px}
+ .about-intro{font-size:12px;line-height:1.75}
+ .about-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:18px}
+ .about-card{padding:13px}
+ .about-card h3{font-size:12px}
+ .about-card p{font-size:10px}
+ .about-bottom{font-size:11px;padding:14px}
+}
+@media(max-width:390px){.about-grid{grid-template-columns:1fr}}
+
 /* Tablet */
 @media(max-width:950px){
  .app-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -227,9 +252,9 @@ h1 span{color:var(--yellow)}
 <body>
 <div class="shell">
 <header class="topbar">
-  <a class="brand" href="#" aria-label="FIXZY BUSINESS beranda">
+  <a class="brand" href="#tentang" aria-label="Tentang FIXZY BUSINESS">
     <span class="logo-frame"><img src="logofixzy.png" alt="Logo FIXZY"></span>
-    <span class="brand-copy"><span class="brand-label">DIGITAL COMMAND CENTER</span><span class="brand-name">FIXZY BUSINESS</span></span>
+    <span class="brand-copy"><span class="brand-label">DIGITAL SOLUTIONS FOR ALL BUSINESSES</span><span class="brand-name">FIXZY BUSINESS</span></span>
   </a>
   <div class="top-right"><span class="live">PORTAL ONLINE</span><span class="top-tag">PRO EDITION</span></div>
 </header>
@@ -238,7 +263,7 @@ h1 span{color:var(--yellow)}
 <section class="promo-wrap" aria-label="FIXZY BUSINESS">
   <div class="promo-carousel" id="promoCarousel">
     <div class="promo-track" id="promoTrack">
-      <a class="promo-slide" href="https://fixzy-business.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Kenali FIXZY BUSINESS">
+      <a class="promo-slide" href="#tentang" aria-label="Pelajari tentang FIXZY BUSINESS">
         <img src="fixzyyudi.png" alt="FIXZY BUSINESS — Digital Solutions for All Businesses">
       </a>
 
@@ -295,7 +320,7 @@ h1 span{color:var(--yellow)}
     <button class="promo-dot" type="button" aria-label="Slide 5" data-slide="4"></button>
   </div>
 
-  <a class="promo-link" href="https://fixzy-business.vercel.app" target="_blank" rel="noopener noreferrer">KENALI FIXZY BUSINESS <span aria-hidden="true">↗</span></a>
+  <a class="promo-link" href="#tentang">KENALI FIXZY BUSINESS <span aria-hidden="true">↓</span></a>
   <p class="promo-note">DIGITAL SOLUTIONS FOR ALL BUSINESSES · FIXZY BUSINESS</p>
 </section>
 
@@ -304,9 +329,62 @@ h1 span{color:var(--yellow)}
     <div class="kicker">Digital Solutions for All Businesses</div>
     <h1>Semua akses.<br><span>Satu portal.</span></h1>
     <p>Selamat datang di FIXZY BUSINESS, pusat akses digital untuk berbagai aplikasi usaha, layanan teknisi, toko, administrasi acara, dan alat bantu produktivitas. Semua tautan penting tersedia dalam satu portal yang praktis.</p>
-    <div class="hero-actions"><a class="btn-main" href="#aplikasi">JELAJAHI APLIKASI <span>↓</span></a><a class="btn-ghost" href="https://fixzy-business.vercel.app" target="_blank" rel="noopener noreferrer">BUKA FIXZY BUSINESS ↗</a></div>
+    <div class="hero-actions"><a class="btn-main" href="#aplikasi">JELAJAHI APLIKASI <span>↓</span></a><a class="btn-ghost" href="#tentang">TENTANG FIXZY BUSINESS ↓</a></div>
   </div>
   <div class="hero-visual" aria-hidden="true"><div class="visual-ring"><span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span><span class="orbit-label ol1">BUSINESS HUB</span><span class="orbit-label ol2">SMART ACCESS</span><span class="orbit-label ol3">FIXZY / PRO</span><div class="visual-core">FX</div></div></div>
+</section>
+
+
+<section class="about-section" id="tentang" aria-labelledby="aboutTitle">
+  <div class="about-heading">
+    <div class="about-eyebrow">MENGENAL FIXZY BUSINESS</div>
+    <h2 class="about-title" id="aboutTitle">Satu ekosistem untuk<br><span>berbagai solusi digital.</span></h2>
+    <p class="about-intro">
+      FIXZY BUSINESS adalah ekosistem dan pusat akses digital yang menaungi berbagai aplikasi,
+      website, serta layanan digital dalam satu identitas. FIXZY tidak hanya berfokus pada
+      usaha servis HP, tetapi dikembangkan untuk mendukung beragam kebutuhan usaha,
+      komunitas, kegiatan, dan produktivitas sehari-hari.
+    </p>
+  </div>
+
+  <div class="about-grid">
+    <article class="about-card">
+      <div class="about-card-icon">01</div>
+      <h3>Beragam Platform Digital</h3>
+      <p>Menghubungkan berbagai website dan aplikasi FIXZY melalui satu portal agar layanan lebih mudah ditemukan dan diakses.</p>
+    </article>
+    <article class="about-card">
+      <div class="about-card-icon">02</div>
+      <h3>Solusi untuk Berbagai Usaha</h3>
+      <p>Mendukung kebutuhan operasional seperti servis, penjualan, pengelolaan toko, serta pencatatan dan pemantauan usaha.</p>
+    </article>
+    <article class="about-card">
+      <div class="about-card-icon">03</div>
+      <h3>Layanan dan Komunitas</h3>
+      <p>Menyediakan akses ke platform komunitas, layanan teknisi, dan layanan digital lain yang dikembangkan dalam ekosistem FIXZY.</p>
+    </article>
+    <article class="about-card">
+      <div class="about-card-icon">04</div>
+      <h3>Administrasi dan Kegiatan</h3>
+      <p>Mencakup perangkat digital untuk membantu kebutuhan pendaftaran dan administrasi kegiatan atau acara.</p>
+    </article>
+    <article class="about-card">
+      <div class="about-card-icon">05</div>
+      <h3>Alat Bantu Produktivitas</h3>
+      <p>Menghadirkan alat bantu digital untuk kebutuhan praktis, pengelolaan informasi, dan aktivitas harian.</p>
+    </article>
+    <article class="about-card">
+      <div class="about-card-icon">06</div>
+      <h3>Terus Berkembang</h3>
+      <p>Ekosistem FIXZY dirancang agar dapat bertambah seiring hadirnya aplikasi, website, dan solusi digital baru.</p>
+    </article>
+  </div>
+
+  <div class="about-bottom">
+    <strong>Visi FIXZY BUSINESS:</strong> menghadirkan solusi digital yang mudah dijangkau dan bermanfaat
+    bagi berbagai jenis usaha dan kebutuhan. Karena itu, tagline FIXZY BUSINESS adalah
+    <strong>DIGITAL SOLUTIONS FOR ALL BUSINESSES.</strong>
+  </div>
 </section>
 
 <section class="stats" aria-label="Ringkasan portal">
